@@ -1,0 +1,361 @@
+pedido_id,data,produto,categoria,quantidade,preco_unitario,regiao,cidade,canal
+1,2026-01-24,Kit skincare,Beleza,1,149.90,Nordeste,Salvador,Loja física
+2,2026-01-24,Monitor 24pol,Eletrônicos,2,899.90,Sudeste,São Paulo,Online
+3,2026-01-19,Kit skincare,Beleza,1,149.90,Norte,Manaus,Loja física
+4,2026-01-07,Notebook,Eletrônicos,1,2899.90,Nordeste,Salvador,Online
+5,2026-01-18,Garrafa térmica,Esporte,1,79.90,Norte,Manaus,Online
+6,2026-01-08,Perfume 100ml,Beleza,4,229.90,Norte,Manaus,Loja física
+7,2026-01-25,Mochila,Esporte,1,199.90,Sul,Curitiba,Online
+8,2026-01-09,Perfume 100ml,Beleza,3,229.90,Centro-Oeste,Goiânia,Online
+9,2026-01-03,Monitor 24pol,Eletrônicos,1,899.90,Sul,Curitiba,Loja física
+10,2026-01-20,Mouse sem fio,Eletrônicos,3,89.90,Sul,Curitiba,Loja física
+11,2026-01-18,Caderno pautado,Papelaria,4,29.90,Nordeste,Salvador,Online
+12,2026-01-10,Luminária LED,Casa e Escritório,5,119.90,Nordeste,Salvador,Loja física
+13,2026-01-02,Mochila,Esporte,1,199.90,Sudeste,São Paulo,Online
+14,2026-01-28,Caderno pautado,Papelaria,1,29.90,Sul,Curitiba,Online
+15,2026-01-09,Caneta esferográfica (cx),Papelaria,4,19.90,Nordeste,Salvador,Loja física
+16,2026-01-12,Kit skincare,Beleza,2,149.90,Sul,Curitiba,Loja física
+17,2026-01-20,Monitor 24pol,Eletrônicos,1,899.90,Sul,Curitiba,Online
+18,2026-01-15,Garrafa térmica,Esporte,2,79.90,Sudeste,São Paulo,Loja física
+19,2026-01-22,Cadeira de escritório,Casa e Escritório,2,749.90,Norte,Manaus,Loja física
+20,2026-01-27,Caneta esferográfica (cx),Papelaria,2,19.90,Nordeste,Salvador,Online
+21,2026-01-09,Caderno pautado,Papelaria,4,29.90,Sul,Curitiba,Online
+22,2026-01-07,Monitor 24pol,Eletrônicos,3,899.90,Norte,Manaus,Loja física
+23,2026-01-09,Luminária LED,Casa e Escritório,2,119.90,Centro-Oeste,Goiânia,Online
+24,2026-01-09,Monitor 24pol,Eletrônicos,5,899.90,Norte,Manaus,Loja física
+25,2026-01-08,Mochila,Esporte,3,199.90,Centro-Oeste,Goiânia,Online
+26,2026-01-25,Garrafa térmica,Esporte,1,79.90,Centro-Oeste,Goiânia,Online
+27,2026-01-21,Caneta esferográfica (cx),Papelaria,2,19.90,Nordeste,Salvador,Online
+28,2026-01-03,Caderno pautado,Papelaria,5,29.90,Centro-Oeste,Goiânia,Loja física
+29,2026-01-17,Luminária LED,Casa e Escritório,4,119.90,Norte,Manaus,Loja física
+30,2026-01-22,Garrafa térmica,Esporte,1,79.90,Nordeste,Salvador,Loja física
+31,2026-01-10,Caderno pautado,Papelaria,1,29.90,Sul,Curitiba,Loja física
+32,2026-01-24,Teclado mecânico,Eletrônicos,1,249.90,Centro-Oeste,Goiânia,Loja física
+33,2026-01-04,Garrafa térmica,Esporte,5,79.90,Sudeste,São Paulo,Loja física
+34,2026-01-07,Caneta esferográfica (cx),Papelaria,5,19.90,Norte,Manaus,Online
+35,2026-01-25,Mesa de escritório,Casa e Escritório,5,599.90,Sudeste,São Paulo,Online
+36,2026-01-01,Mochila,Esporte,4,199.90,Sul,Curitiba,Online
+37,2026-01-02,Mesa de escritório,Casa e Escritório,2,599.90,Sul,Curitiba,Online
+38,2026-01-24,Mochila,Esporte,1,199.90,Nordeste,Salvador,Loja física
+39,2026-01-25,Caneta esferográfica (cx),Papelaria,5,19.90,Nordeste,Salvador,Online
+40,2026-01-06,Teclado mecânico,Eletrônicos,5,249.90,Centro-Oeste,Goiânia,Loja física
+41,2026-01-07,Garrafa térmica,Esporte,4,79.90,Norte,Manaus,Online
+42,2026-01-22,Perfume 100ml,Beleza,4,229.90,Sul,Curitiba,Loja física
+43,2026-01-04,Tênis de corrida,Esporte,4,349.90,Norte,Manaus,Online
+44,2026-01-01,Monitor 24pol,Eletrônicos,3,899.90,Nordeste,Salvador,Online
+45,2026-01-03,Mochila,Esporte,1,199.90,Sudeste,São Paulo,Online
+46,2026-01-28,Monitor 24pol,Eletrônicos,1,899.90,Nordeste,Salvador,Loja física
+47,2026-01-09,Mouse sem fio,Eletrônicos,2,89.90,Norte,Manaus,Loja física
+48,2026-01-24,Monitor 24pol,Eletrônicos,2,899.90,Norte,Manaus,Loja física
+49,2026-01-07,Monitor 24pol,Eletrônicos,4,899.90,Centro-Oeste,Goiânia,Online
+50,2026-01-14,Mouse sem fio,Eletrônicos,3,89.90,Centro-Oeste,Goiânia,Loja física
+51,2026-01-02,Tênis de corrida,Esporte,1,349.90,Nordeste,Salvador,Loja física
+52,2026-01-08,Perfume 100ml,Beleza,1,229.90,Sul,Curitiba,Online
+53,2026-01-05,Monitor 24pol,Eletrônicos,4,899.90,Norte,Manaus,Loja física
+54,2026-01-08,Teclado mecânico,Eletrônicos,4,249.90,Sul,Curitiba,Online
+55,2026-01-02,Tênis de corrida,Esporte,1,349.90,Norte,Manaus,Online
+56,2026-01-14,Mouse sem fio,Eletrônicos,2,89.90,Sudeste,São Paulo,Loja física
+57,2026-01-02,Tênis de corrida,Esporte,4,349.90,Sudeste,São Paulo,Online
+58,2026-01-09,Luminária LED,Casa e Escritório,4,119.90,Nordeste,Salvador,Loja física
+59,2026-01-22,Cadeira de escritório,Casa e Escritório,5,749.90,Centro-Oeste,Goiânia,Loja física
+60,2026-01-07,Teclado mecânico,Eletrônicos,3,249.90,Sudeste,São Paulo,Online
+61,2026-02-24,Mochila,Esporte,1,199.90,Norte,Manaus,Loja física
+62,2026-02-16,Notebook,Eletrônicos,5,2899.90,Nordeste,Salvador,Online
+63,2026-02-28,Notebook,Eletrônicos,1,2899.90,Norte,Manaus,Online
+64,2026-02-22,Mouse sem fio,Eletrônicos,1,89.90,Norte,Manaus,Online
+65,2026-02-08,Luminária LED,Casa e Escritório,5,119.90,Nordeste,Salvador,Online
+66,2026-02-22,Mochila,Esporte,4,199.90,Nordeste,Salvador,Loja física
+67,2026-02-08,Cadeira de escritório,Casa e Escritório,3,749.90,Sudeste,São Paulo,Loja física
+68,2026-02-15,Luminária LED,Casa e Escritório,3,119.90,Sudeste,São Paulo,Loja física
+69,2026-02-15,Caderno pautado,Papelaria,1,29.90,Nordeste,Salvador,Online
+70,2026-02-17,Mouse sem fio,Eletrônicos,2,89.90,Norte,Manaus,Loja física
+71,2026-02-08,Teclado mecânico,Eletrônicos,1,249.90,Sul,Curitiba,Loja física
+72,2026-02-27,Cadeira de escritório,Casa e Escritório,4,749.90,Sudeste,São Paulo,Loja física
+73,2026-02-22,Mochila,Esporte,1,199.90,Norte,Manaus,Loja física
+74,2026-02-09,Kit skincare,Beleza,2,149.90,Nordeste,Salvador,Online
+75,2026-02-09,Mouse sem fio,Eletrônicos,2,89.90,Norte,Manaus,Loja física
+76,2026-02-07,Mochila,Esporte,3,199.90,Sudeste,São Paulo,Loja física
+77,2026-02-28,Garrafa térmica,Esporte,3,79.90,Centro-Oeste,Goiânia,Online
+78,2026-02-02,Mouse sem fio,Eletrônicos,3,89.90,Centro-Oeste,Goiânia,Online
+79,2026-02-06,Mesa de escritório,Casa e Escritório,3,599.90,Sudeste,São Paulo,Loja física
+80,2026-02-01,Garrafa térmica,Esporte,5,79.90,Centro-Oeste,Goiânia,Online
+81,2026-02-02,Mouse sem fio,Eletrônicos,5,89.90,Sudeste,São Paulo,Loja física
+82,2026-02-14,Mochila,Esporte,2,199.90,Norte,Manaus,Online
+83,2026-02-26,Notebook,Eletrônicos,3,2899.90,Sul,Curitiba,Online
+84,2026-02-22,Mesa de escritório,Casa e Escritório,2,599.90,Sudeste,São Paulo,Online
+85,2026-02-20,Mesa de escritório,Casa e Escritório,4,599.90,Norte,Manaus,Online
+86,2026-02-14,Monitor 24pol,Eletrônicos,2,899.90,Sudeste,São Paulo,Online
+87,2026-02-26,Teclado mecânico,Eletrônicos,4,249.90,Sul,Curitiba,Online
+88,2026-02-13,Cadeira de escritório,Casa e Escritório,1,749.90,Sudeste,São Paulo,Online
+89,2026-02-07,Caneta esferográfica (cx),Papelaria,2,19.90,Centro-Oeste,Goiânia,Loja física
+90,2026-02-08,Mesa de escritório,Casa e Escritório,2,599.90,Sul,Curitiba,Online
+91,2026-02-11,Kit skincare,Beleza,4,149.90,Sudeste,São Paulo,Loja física
+92,2026-02-12,Caneta esferográfica (cx),Papelaria,3,19.90,Nordeste,Salvador,Loja física
+93,2026-02-01,Kit skincare,Beleza,3,149.90,Norte,Manaus,Online
+94,2026-02-09,Cadeira de escritório,Casa e Escritório,5,749.90,Sudeste,São Paulo,Online
+95,2026-02-12,Mouse sem fio,Eletrônicos,4,89.90,Norte,Manaus,Loja física
+96,2026-02-04,Luminária LED,Casa e Escritório,5,119.90,Norte,Manaus,Loja física
+97,2026-02-02,Mochila,Esporte,3,199.90,Sudeste,São Paulo,Loja física
+98,2026-02-22,Notebook,Eletrônicos,5,2899.90,Norte,Manaus,Online
+99,2026-02-22,Mesa de escritório,Casa e Escritório,1,599.90,Centro-Oeste,Goiânia,Loja física
+100,2026-02-24,Mochila,Esporte,1,199.90,Sul,Curitiba,Loja física
+101,2026-02-11,Garrafa térmica,Esporte,4,79.90,Sul,Curitiba,Loja física
+102,2026-02-05,Perfume 100ml,Beleza,5,229.90,Sul,Curitiba,Online
+103,2026-02-20,Luminária LED,Casa e Escritório,2,119.90,Centro-Oeste,Goiânia,Loja física
+104,2026-02-10,Luminária LED,Casa e Escritório,1,119.90,Norte,Manaus,Loja física
+105,2026-02-20,Monitor 24pol,Eletrônicos,5,899.90,Centro-Oeste,Goiânia,Loja física
+106,2026-02-22,Tênis de corrida,Esporte,4,349.90,Centro-Oeste,Goiânia,Online
+107,2026-02-22,Garrafa térmica,Esporte,2,79.90,Centro-Oeste,Goiânia,Online
+108,2026-02-11,Cadeira de escritório,Casa e Escritório,5,749.90,Norte,Manaus,Online
+109,2026-02-08,Caneta esferográfica (cx),Papelaria,3,19.90,Sudeste,São Paulo,Online
+110,2026-02-08,Teclado mecânico,Eletrônicos,1,249.90,Nordeste,Salvador,Loja física
+111,2026-02-14,Mochila,Esporte,4,199.90,Nordeste,Salvador,Online
+112,2026-02-13,Perfume 100ml,Beleza,4,229.90,Centro-Oeste,Goiânia,Online
+113,2026-02-25,Teclado mecânico,Eletrônicos,1,249.90,Nordeste,Salvador,Loja física
+114,2026-02-15,Monitor 24pol,Eletrônicos,5,899.90,Sudeste,São Paulo,Online
+115,2026-02-15,Garrafa térmica,Esporte,1,79.90,Sudeste,São Paulo,Online
+116,2026-02-18,Caderno pautado,Papelaria,5,29.90,Centro-Oeste,Goiânia,Loja física
+117,2026-02-27,Caderno pautado,Papelaria,5,29.90,Centro-Oeste,Goiânia,Loja física
+118,2026-02-06,Caneta esferográfica (cx),Papelaria,4,19.90,Norte,Manaus,Loja física
+119,2026-02-27,Tênis de corrida,Esporte,2,349.90,Sul,Curitiba,Loja física
+120,2026-02-21,Caderno pautado,Papelaria,4,29.90,Norte,Manaus,Online
+121,2026-03-23,Cadeira de escritório,Casa e Escritório,1,749.90,Centro-Oeste,Goiânia,Loja física
+122,2026-03-11,Monitor 24pol,Eletrônicos,3,899.90,Sul,Curitiba,Online
+123,2026-03-13,Teclado mecânico,Eletrônicos,2,249.90,Sudeste,São Paulo,Online
+124,2026-03-14,Perfume 100ml,Beleza,1,229.90,Sudeste,São Paulo,Loja física
+125,2026-03-14,Mesa de escritório,Casa e Escritório,4,599.90,Norte,Manaus,Online
+126,2026-03-25,Monitor 24pol,Eletrônicos,4,899.90,Centro-Oeste,Goiânia,Online
+127,2026-03-16,Caneta esferográfica (cx),Papelaria,4,19.90,Norte,Manaus,Online
+128,2026-03-28,Mesa de escritório,Casa e Escritório,4,599.90,Sul,Curitiba,Loja física
+129,2026-03-08,Garrafa térmica,Esporte,5,79.90,Norte,Manaus,Loja física
+130,2026-03-16,Monitor 24pol,Eletrônicos,4,899.90,Sul,Curitiba,Online
+131,2026-03-24,Luminária LED,Casa e Escritório,4,119.90,Sul,Curitiba,Online
+132,2026-03-20,Caneta esferográfica (cx),Papelaria,2,19.90,Centro-Oeste,Goiânia,Online
+133,2026-03-22,Luminária LED,Casa e Escritório,5,119.90,Norte,Manaus,Online
+134,2026-03-28,Mouse sem fio,Eletrônicos,2,89.90,Centro-Oeste,Goiânia,Loja física
+135,2026-03-13,Teclado mecânico,Eletrônicos,3,249.90,Nordeste,Salvador,Loja física
+136,2026-03-11,Monitor 24pol,Eletrônicos,3,899.90,Centro-Oeste,Goiânia,Loja física
+137,2026-03-27,Cadeira de escritório,Casa e Escritório,3,749.90,Centro-Oeste,Goiânia,Online
+138,2026-03-02,Tênis de corrida,Esporte,5,349.90,Nordeste,Salvador,Loja física
+139,2026-03-25,Monitor 24pol,Eletrônicos,1,899.90,Nordeste,Salvador,Online
+140,2026-03-20,Monitor 24pol,Eletrônicos,1,899.90,Sudeste,São Paulo,Online
+141,2026-03-22,Monitor 24pol,Eletrônicos,4,899.90,Sudeste,São Paulo,Online
+142,2026-03-23,Mochila,Esporte,4,199.90,Sudeste,São Paulo,Loja física
+143,2026-03-20,Caderno pautado,Papelaria,2,29.90,Sul,Curitiba,Online
+144,2026-03-04,Caderno pautado,Papelaria,3,29.90,Sudeste,São Paulo,Online
+145,2026-03-13,Cadeira de escritório,Casa e Escritório,4,749.90,Norte,Manaus,Online
+146,2026-03-04,Mouse sem fio,Eletrônicos,2,89.90,Norte,Manaus,Loja física
+147,2026-03-26,Caneta esferográfica (cx),Papelaria,1,19.90,Norte,Manaus,Online
+148,2026-03-22,Mesa de escritório,Casa e Escritório,4,599.90,Norte,Manaus,Loja física
+149,2026-03-01,Mouse sem fio,Eletrônicos,3,89.90,Norte,Manaus,Loja física
+150,2026-03-14,Caneta esferográfica (cx),Papelaria,1,19.90,Centro-Oeste,Goiânia,Loja física
+151,2026-03-14,Kit skincare,Beleza,2,149.90,Centro-Oeste,Goiânia,Online
+152,2026-03-20,Perfume 100ml,Beleza,3,229.90,Norte,Manaus,Loja física
+153,2026-03-09,Tênis de corrida,Esporte,5,349.90,Centro-Oeste,Goiânia,Loja física
+154,2026-03-09,Caneta esferográfica (cx),Papelaria,1,19.90,Sudeste,São Paulo,Loja física
+155,2026-03-20,Monitor 24pol,Eletrônicos,5,899.90,Centro-Oeste,Goiânia,Loja física
+156,2026-03-28,Mesa de escritório,Casa e Escritório,4,599.90,Nordeste,Salvador,Loja física
+157,2026-03-12,Teclado mecânico,Eletrônicos,2,249.90,Centro-Oeste,Goiânia,Loja física
+158,2026-03-23,Mesa de escritório,Casa e Escritório,5,599.90,Sul,Curitiba,Loja física
+159,2026-03-07,Garrafa térmica,Esporte,5,79.90,Nordeste,Salvador,Online
+160,2026-03-18,Monitor 24pol,Eletrônicos,4,899.90,Centro-Oeste,Goiânia,Online
+161,2026-03-15,Perfume 100ml,Beleza,4,229.90,Centro-Oeste,Goiânia,Online
+162,2026-03-13,Mouse sem fio,Eletrônicos,2,89.90,Sul,Curitiba,Online
+163,2026-03-16,Cadeira de escritório,Casa e Escritório,3,749.90,Norte,Manaus,Loja física
+164,2026-03-12,Luminária LED,Casa e Escritório,3,119.90,Norte,Manaus,Loja física
+165,2026-03-08,Cadeira de escritório,Casa e Escritório,3,749.90,Sul,Curitiba,Online
+166,2026-03-04,Perfume 100ml,Beleza,3,229.90,Sudeste,São Paulo,Online
+167,2026-03-09,Monitor 24pol,Eletrônicos,4,899.90,Sudeste,São Paulo,Loja física
+168,2026-03-08,Mouse sem fio,Eletrônicos,3,89.90,Sudeste,São Paulo,Loja física
+169,2026-03-23,Teclado mecânico,Eletrônicos,1,249.90,Sul,Curitiba,Online
+170,2026-03-18,Cadeira de escritório,Casa e Escritório,1,749.90,Nordeste,Salvador,Loja física
+171,2026-03-04,Perfume 100ml,Beleza,4,229.90,Sudeste,São Paulo,Online
+172,2026-03-16,Mochila,Esporte,4,199.90,Sul,Curitiba,Loja física
+173,2026-03-09,Mesa de escritório,Casa e Escritório,1,599.90,Sudeste,São Paulo,Loja física
+174,2026-03-16,Mouse sem fio,Eletrônicos,4,89.90,Nordeste,Salvador,Online
+175,2026-03-05,Mochila,Esporte,2,199.90,Nordeste,Salvador,Loja física
+176,2026-03-18,Mouse sem fio,Eletrônicos,1,89.90,Sudeste,São Paulo,Loja física
+177,2026-03-08,Mochila,Esporte,5,199.90,Norte,Manaus,Loja física
+178,2026-03-28,Tênis de corrida,Esporte,3,349.90,Centro-Oeste,Goiânia,Loja física
+179,2026-03-02,Cadeira de escritório,Casa e Escritório,5,749.90,Norte,Manaus,Online
+180,2026-03-09,Caderno pautado,Papelaria,2,29.90,Sudeste,São Paulo,Online
+181,2026-04-18,Teclado mecânico,Eletrônicos,2,249.90,Sudeste,São Paulo,Online
+182,2026-04-15,Teclado mecânico,Eletrônicos,4,249.90,Nordeste,Salvador,Loja física
+183,2026-04-10,Cadeira de escritório,Casa e Escritório,2,749.90,Nordeste,Salvador,Loja física
+184,2026-04-22,Perfume 100ml,Beleza,1,229.90,Centro-Oeste,Goiânia,Online
+185,2026-04-14,Cadeira de escritório,Casa e Escritório,2,749.90,Norte,Manaus,Online
+186,2026-04-09,Garrafa térmica,Esporte,2,79.90,Sudeste,São Paulo,Online
+187,2026-04-26,Mouse sem fio,Eletrônicos,2,89.90,Nordeste,Salvador,Loja física
+188,2026-04-15,Mochila,Esporte,3,199.90,Norte,Manaus,Online
+189,2026-04-09,Tênis de corrida,Esporte,4,349.90,Sul,Curitiba,Loja física
+190,2026-04-02,Tênis de corrida,Esporte,5,349.90,Nordeste,Salvador,Loja física
+191,2026-04-09,Perfume 100ml,Beleza,5,229.90,Sul,Curitiba,Online
+192,2026-04-19,Mouse sem fio,Eletrônicos,5,89.90,Sudeste,São Paulo,Online
+193,2026-04-02,Caderno pautado,Papelaria,5,29.90,Sul,Curitiba,Online
+194,2026-04-09,Tênis de corrida,Esporte,4,349.90,Norte,Manaus,Online
+195,2026-04-03,Mochila,Esporte,4,199.90,Centro-Oeste,Goiânia,Loja física
+196,2026-04-11,Mesa de escritório,Casa e Escritório,3,599.90,Centro-Oeste,Goiânia,Online
+197,2026-04-14,Caneta esferográfica (cx),Papelaria,3,19.90,Sudeste,São Paulo,Loja física
+198,2026-04-02,Cadeira de escritório,Casa e Escritório,5,749.90,Centro-Oeste,Goiânia,Loja física
+199,2026-04-11,Mouse sem fio,Eletrônicos,3,89.90,Sul,Curitiba,Online
+200,2026-04-27,Caderno pautado,Papelaria,5,29.90,Centro-Oeste,Goiânia,Online
+201,2026-04-14,Kit skincare,Beleza,4,149.90,Norte,Manaus,Online
+202,2026-04-20,Monitor 24pol,Eletrônicos,3,899.90,Norte,Manaus,Loja física
+203,2026-04-07,Kit skincare,Beleza,1,149.90,Centro-Oeste,Goiânia,Loja física
+204,2026-04-15,Garrafa térmica,Esporte,3,79.90,Sudeste,São Paulo,Loja física
+205,2026-04-26,Mouse sem fio,Eletrônicos,5,89.90,Nordeste,Salvador,Online
+206,2026-04-18,Perfume 100ml,Beleza,3,229.90,Sudeste,São Paulo,Online
+207,2026-04-08,Garrafa térmica,Esporte,1,79.90,Centro-Oeste,Goiânia,Online
+208,2026-04-16,Tênis de corrida,Esporte,2,349.90,Nordeste,Salvador,Loja física
+209,2026-04-27,Garrafa térmica,Esporte,4,79.90,Sul,Curitiba,Loja física
+210,2026-04-18,Tênis de corrida,Esporte,4,349.90,Sudeste,São Paulo,Online
+211,2026-04-17,Luminária LED,Casa e Escritório,5,119.90,Sudeste,São Paulo,Online
+212,2026-04-25,Caneta esferográfica (cx),Papelaria,3,19.90,Nordeste,Salvador,Loja física
+213,2026-04-27,Mesa de escritório,Casa e Escritório,3,599.90,Norte,Manaus,Online
+214,2026-04-19,Cadeira de escritório,Casa e Escritório,5,749.90,Sul,Curitiba,Loja física
+215,2026-04-18,Caneta esferográfica (cx),Papelaria,4,19.90,Sudeste,São Paulo,Loja física
+216,2026-04-25,Mesa de escritório,Casa e Escritório,5,599.90,Sul,Curitiba,Loja física
+217,2026-04-23,Tênis de corrida,Esporte,2,349.90,Sul,Curitiba,Online
+218,2026-04-28,Mochila,Esporte,2,199.90,Centro-Oeste,Goiânia,Loja física
+219,2026-04-23,Notebook,Eletrônicos,4,2899.90,Sul,Curitiba,Loja física
+220,2026-04-02,Luminária LED,Casa e Escritório,4,119.90,Sudeste,São Paulo,Online
+221,2026-04-28,Garrafa térmica,Esporte,3,79.90,Norte,Manaus,Online
+222,2026-04-17,Caneta esferográfica (cx),Papelaria,1,19.90,Centro-Oeste,Goiânia,Loja física
+223,2026-04-28,Notebook,Eletrônicos,4,2899.90,Sudeste,São Paulo,Online
+224,2026-04-11,Mouse sem fio,Eletrônicos,3,89.90,Centro-Oeste,Goiânia,Loja física
+225,2026-04-28,Kit skincare,Beleza,3,149.90,Nordeste,Salvador,Loja física
+226,2026-04-02,Mesa de escritório,Casa e Escritório,5,599.90,Centro-Oeste,Goiânia,Online
+227,2026-04-24,Monitor 24pol,Eletrônicos,2,899.90,Sul,Curitiba,Online
+228,2026-04-15,Luminária LED,Casa e Escritório,1,119.90,Nordeste,Salvador,Online
+229,2026-04-02,Perfume 100ml,Beleza,1,229.90,Sul,Curitiba,Loja física
+230,2026-04-12,Caderno pautado,Papelaria,3,29.90,Nordeste,Salvador,Loja física
+231,2026-04-17,Luminária LED,Casa e Escritório,2,119.90,Sudeste,São Paulo,Loja física
+232,2026-04-06,Mochila,Esporte,2,199.90,Sudeste,São Paulo,Online
+233,2026-04-22,Mochila,Esporte,5,199.90,Centro-Oeste,Goiânia,Online
+234,2026-04-08,Tênis de corrida,Esporte,2,349.90,Norte,Manaus,Loja física
+235,2026-04-09,Kit skincare,Beleza,4,149.90,Sul,Curitiba,Online
+236,2026-04-22,Caderno pautado,Papelaria,3,29.90,Centro-Oeste,Goiânia,Online
+237,2026-04-19,Mouse sem fio,Eletrônicos,3,89.90,Centro-Oeste,Goiânia,Loja física
+238,2026-04-15,Kit skincare,Beleza,3,149.90,Centro-Oeste,Goiânia,Loja física
+239,2026-04-04,Monitor 24pol,Eletrônicos,4,899.90,Centro-Oeste,Goiânia,Online
+240,2026-04-19,Luminária LED,Casa e Escritório,3,119.90,Norte,Manaus,Loja física
+241,2026-05-27,Perfume 100ml,Beleza,1,229.90,Sul,Curitiba,Loja física
+242,2026-05-28,Cadeira de escritório,Casa e Escritório,5,749.90,Nordeste,Salvador,Online
+243,2026-05-25,Mochila,Esporte,3,199.90,Centro-Oeste,Goiânia,Online
+244,2026-05-21,Mochila,Esporte,2,199.90,Sul,Curitiba,Online
+245,2026-05-21,Mochila,Esporte,2,199.90,Sul,Curitiba,Online
+246,2026-05-26,Kit skincare,Beleza,3,149.90,Nordeste,Salvador,Loja física
+247,2026-05-24,Notebook,Eletrônicos,3,2899.90,Norte,Manaus,Online
+248,2026-05-24,Mouse sem fio,Eletrônicos,3,89.90,Sul,Curitiba,Loja física
+249,2026-05-26,Teclado mecânico,Eletrônicos,2,249.90,Sudeste,São Paulo,Loja física
+250,2026-05-27,Garrafa térmica,Esporte,3,79.90,Norte,Manaus,Online
+251,2026-05-24,Cadeira de escritório,Casa e Escritório,3,749.90,Centro-Oeste,Goiânia,Loja física
+252,2026-05-03,Caderno pautado,Papelaria,4,29.90,Nordeste,Salvador,Online
+253,2026-05-28,Caderno pautado,Papelaria,4,29.90,Sudeste,São Paulo,Loja física
+254,2026-05-09,Mouse sem fio,Eletrônicos,1,89.90,Centro-Oeste,Goiânia,Online
+255,2026-05-19,Tênis de corrida,Esporte,3,349.90,Sul,Curitiba,Loja física
+256,2026-05-22,Caneta esferográfica (cx),Papelaria,1,19.90,Sul,Curitiba,Online
+257,2026-05-18,Tênis de corrida,Esporte,5,349.90,Nordeste,Salvador,Loja física
+258,2026-05-21,Mochila,Esporte,1,199.90,Sudeste,São Paulo,Loja física
+259,2026-05-04,Perfume 100ml,Beleza,4,229.90,Sul,Curitiba,Online
+260,2026-05-16,Notebook,Eletrônicos,3,2899.90,Nordeste,Salvador,Online
+261,2026-05-05,Mouse sem fio,Eletrônicos,5,89.90,Sudeste,São Paulo,Loja física
+262,2026-05-14,Tênis de corrida,Esporte,5,349.90,Sul,Curitiba,Online
+263,2026-05-20,Luminária LED,Casa e Escritório,4,119.90,Nordeste,Salvador,Loja física
+264,2026-05-07,Cadeira de escritório,Casa e Escritório,3,749.90,Nordeste,Salvador,Loja física
+265,2026-05-04,Tênis de corrida,Esporte,3,349.90,Sudeste,São Paulo,Loja física
+266,2026-05-13,Garrafa térmica,Esporte,1,79.90,Sul,Curitiba,Loja física
+267,2026-05-03,Monitor 24pol,Eletrônicos,4,899.90,Nordeste,Salvador,Online
+268,2026-05-02,Kit skincare,Beleza,1,149.90,Norte,Manaus,Loja física
+269,2026-05-07,Monitor 24pol,Eletrônicos,5,899.90,Sudeste,São Paulo,Online
+270,2026-05-19,Caneta esferográfica (cx),Papelaria,2,19.90,Norte,Manaus,Online
+271,2026-05-25,Caneta esferográfica (cx),Papelaria,3,19.90,Sudeste,São Paulo,Online
+272,2026-05-09,Caderno pautado,Papelaria,1,29.90,Norte,Manaus,Online
+273,2026-05-26,Teclado mecânico,Eletrônicos,3,249.90,Norte,Manaus,Online
+274,2026-05-01,Mouse sem fio,Eletrônicos,2,89.90,Nordeste,Salvador,Loja física
+275,2026-05-11,Caderno pautado,Papelaria,5,29.90,Sudeste,São Paulo,Online
+276,2026-05-05,Teclado mecânico,Eletrônicos,1,249.90,Sul,Curitiba,Loja física
+277,2026-05-16,Garrafa térmica,Esporte,1,79.90,Nordeste,Salvador,Loja física
+278,2026-05-19,Caderno pautado,Papelaria,5,29.90,Sul,Curitiba,Online
+279,2026-05-20,Tênis de corrida,Esporte,2,349.90,Norte,Manaus,Online
+280,2026-05-15,Perfume 100ml,Beleza,3,229.90,Norte,Manaus,Online
+281,2026-05-14,Notebook,Eletrônicos,4,2899.90,Centro-Oeste,Goiânia,Online
+282,2026-05-03,Tênis de corrida,Esporte,1,349.90,Centro-Oeste,Goiânia,Loja física
+283,2026-05-05,Mochila,Esporte,1,199.90,Sudeste,São Paulo,Loja física
+284,2026-05-23,Mochila,Esporte,5,199.90,Norte,Manaus,Loja física
+285,2026-05-10,Luminária LED,Casa e Escritório,5,119.90,Norte,Manaus,Loja física
+286,2026-05-04,Garrafa térmica,Esporte,4,79.90,Norte,Manaus,Online
+287,2026-05-14,Caneta esferográfica (cx),Papelaria,2,19.90,Norte,Manaus,Loja física
+288,2026-05-27,Monitor 24pol,Eletrônicos,3,899.90,Centro-Oeste,Goiânia,Loja física
+289,2026-05-11,Luminária LED,Casa e Escritório,1,119.90,Centro-Oeste,Goiânia,Loja física
+290,2026-05-05,Mesa de escritório,Casa e Escritório,3,599.90,Sul,Curitiba,Loja física
+291,2026-05-03,Mouse sem fio,Eletrônicos,1,89.90,Nordeste,Salvador,Loja física
+292,2026-05-18,Mouse sem fio,Eletrônicos,2,89.90,Sul,Curitiba,Online
+293,2026-05-11,Mochila,Esporte,5,199.90,Norte,Manaus,Online
+294,2026-05-28,Luminária LED,Casa e Escritório,4,119.90,Sul,Curitiba,Online
+295,2026-05-12,Cadeira de escritório,Casa e Escritório,3,749.90,Norte,Manaus,Online
+296,2026-05-05,Mochila,Esporte,2,199.90,Norte,Manaus,Loja física
+297,2026-05-28,Monitor 24pol,Eletrônicos,3,899.90,Nordeste,Salvador,Loja física
+298,2026-05-08,Mouse sem fio,Eletrônicos,5,89.90,Sul,Curitiba,Loja física
+299,2026-05-20,Caneta esferográfica (cx),Papelaria,5,19.90,Norte,Manaus,Online
+300,2026-05-06,Mochila,Esporte,1,199.90,Sul,Curitiba,Loja física
+301,2026-06-12,Perfume 100ml,Beleza,3,229.90,Sul,Curitiba,Online
+302,2026-06-22,Teclado mecânico,Eletrônicos,5,249.90,Sudeste,São Paulo,Loja física
+303,2026-06-03,Mouse sem fio,Eletrônicos,1,89.90,Sudeste,São Paulo,Online
+304,2026-06-11,Luminária LED,Casa e Escritório,4,119.90,Centro-Oeste,Goiânia,Online
+305,2026-06-25,Mesa de escritório,Casa e Escritório,3,599.90,Sul,Curitiba,Online
+306,2026-06-25,Notebook,Eletrônicos,2,2899.90,Sudeste,São Paulo,Online
+307,2026-06-15,Kit skincare,Beleza,3,149.90,Nordeste,Salvador,Loja física
+308,2026-06-14,Tênis de corrida,Esporte,4,349.90,Norte,Manaus,Loja física
+309,2026-06-12,Monitor 24pol,Eletrônicos,1,899.90,Norte,Manaus,Loja física
+310,2026-06-16,Mouse sem fio,Eletrônicos,5,89.90,Sul,Curitiba,Loja física
+311,2026-06-20,Notebook,Eletrônicos,4,2899.90,Sudeste,São Paulo,Online
+312,2026-06-07,Notebook,Eletrônicos,3,2899.90,Sudeste,São Paulo,Online
+313,2026-06-11,Caderno pautado,Papelaria,3,29.90,Sul,Curitiba,Online
+314,2026-06-06,Notebook,Eletrônicos,4,2899.90,Centro-Oeste,Goiânia,Online
+315,2026-06-17,Luminária LED,Casa e Escritório,2,119.90,Norte,Manaus,Loja física
+316,2026-06-14,Mouse sem fio,Eletrônicos,1,89.90,Centro-Oeste,Goiânia,Online
+317,2026-06-19,Tênis de corrida,Esporte,3,349.90,Nordeste,Salvador,Loja física
+318,2026-06-10,Mochila,Esporte,4,199.90,Centro-Oeste,Goiânia,Online
+319,2026-06-06,Luminária LED,Casa e Escritório,3,119.90,Nordeste,Salvador,Loja física
+320,2026-06-14,Caneta esferográfica (cx),Papelaria,1,19.90,Sul,Curitiba,Online
+321,2026-06-13,Monitor 24pol,Eletrônicos,5,899.90,Centro-Oeste,Goiânia,Online
+322,2026-06-08,Luminária LED,Casa e Escritório,3,119.90,Sul,Curitiba,Loja física
+323,2026-06-17,Caderno pautado,Papelaria,1,29.90,Sudeste,São Paulo,Online
+324,2026-06-25,Garrafa térmica,Esporte,2,79.90,Norte,Manaus,Loja física
+325,2026-06-04,Mesa de escritório,Casa e Escritório,2,599.90,Sudeste,São Paulo,Online
+326,2026-06-20,Cadeira de escritório,Casa e Escritório,2,749.90,Sudeste,São Paulo,Online
+327,2026-06-25,Caderno pautado,Papelaria,2,29.90,Nordeste,Salvador,Loja física
+328,2026-06-15,Tênis de corrida,Esporte,5,349.90,Norte,Manaus,Loja física
+329,2026-06-15,Caneta esferográfica (cx),Papelaria,2,19.90,Sul,Curitiba,Online
+330,2026-06-26,Tênis de corrida,Esporte,3,349.90,Centro-Oeste,Goiânia,Loja física
+331,2026-06-17,Mochila,Esporte,3,199.90,Nordeste,Salvador,Online
+332,2026-06-02,Cadeira de escritório,Casa e Escritório,4,749.90,Centro-Oeste,Goiânia,Online
+333,2026-06-21,Mesa de escritório,Casa e Escritório,1,599.90,Sul,Curitiba,Online
+334,2026-06-13,Mochila,Esporte,5,199.90,Norte,Manaus,Loja física
+335,2026-06-15,Mochila,Esporte,1,199.90,Norte,Manaus,Online
+336,2026-06-17,Mesa de escritório,Casa e Escritório,4,599.90,Norte,Manaus,Online
+337,2026-06-26,Notebook,Eletrônicos,1,2899.90,Centro-Oeste,Goiânia,Loja física
+338,2026-06-21,Perfume 100ml,Beleza,5,229.90,Nordeste,Salvador,Online
+339,2026-06-15,Notebook,Eletrônicos,4,2899.90,Sudeste,São Paulo,Online
+340,2026-06-13,Mesa de escritório,Casa e Escritório,3,599.90,Sul,Curitiba,Loja física
+341,2026-06-02,Caderno pautado,Papelaria,5,29.90,Sul,Curitiba,Loja física
+342,2026-06-18,Mouse sem fio,Eletrônicos,1,89.90,Sul,Curitiba,Loja física
+343,2026-06-28,Cadeira de escritório,Casa e Escritório,5,749.90,Sul,Curitiba,Online
+344,2026-06-22,Mesa de escritório,Casa e Escritório,5,599.90,Nordeste,Salvador,Online
+345,2026-06-05,Mesa de escritório,Casa e Escritório,4,599.90,Sul,Curitiba,Online
+346,2026-06-21,Cadeira de escritório,Casa e Escritório,4,749.90,Norte,Manaus,Loja física
+347,2026-06-03,Caneta esferográfica (cx),Papelaria,5,19.90,Sudeste,São Paulo,Loja física
+348,2026-06-12,Garrafa térmica,Esporte,1,79.90,Sul,Curitiba,Loja física
+349,2026-06-25,Teclado mecânico,Eletrônicos,3,249.90,Sudeste,São Paulo,Loja física
+350,2026-06-05,Monitor 24pol,Eletrônicos,2,899.90,Sudeste,São Paulo,Online
+351,2026-06-25,Cadeira de escritório,Casa e Escritório,5,749.90,Nordeste,Salvador,Online
+352,2026-06-05,Kit skincare,Beleza,5,149.90,Sul,Curitiba,Loja física
+353,2026-06-27,Teclado mecânico,Eletrônicos,2,249.90,Sudeste,São Paulo,Online
+354,2026-06-14,Perfume 100ml,Beleza,1,229.90,Centro-Oeste,Goiânia,Loja física
+355,2026-06-20,Kit skincare,Beleza,4,149.90,Sudeste,São Paulo,Loja física
+356,2026-06-18,Caderno pautado,Papelaria,2,29.90,Centro-Oeste,Goiânia,Online
+357,2026-06-12,Cadeira de escritório,Casa e Escritório,2,749.90,Centro-Oeste,Goiânia,Loja física
+358,2026-06-17,Tênis de corrida,Esporte,4,349.90,Sul,Curitiba,Loja física
+359,2026-06-05,Teclado mecânico,Eletrônicos,5,249.90,Sudeste,São Paulo,Loja física
+360,2026-06-18,Notebook,Eletrônicos,3,2899.90,Centro-Oeste,Goiânia,Online
