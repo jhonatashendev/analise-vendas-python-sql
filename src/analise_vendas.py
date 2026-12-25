@@ -5,6 +5,7 @@ Uso: python src/analise_vendas.py
 """
 from pathlib import Path
 
+import matplotlib.pyplot as plt
 import pandas as pd
 
 BASE = Path(__file__).resolve().parent.parent
@@ -33,6 +34,13 @@ def main() -> None:
         "receita_por_mes": df.groupby("ano_mes")["receita"].sum(),
         "top_produtos": df.groupby("produto")["receita"].sum().sort_values(ascending=False).head(10),
     }
+
+    imagens = BASE / "imagens"
+    imagens.mkdir(exist_ok=True)
+    resumos["receita_por_categoria"].plot(kind="barh", color="#2f7d4f", title="Receita por categoria")
+    plt.tight_layout(); plt.savefig(imagens / "receita_por_categoria.svg"); plt.close()
+    resumos["receita_por_mes"].plot(marker="o", color="#2f7d4f", title="Receita por mês")
+    plt.tight_layout(); plt.savefig(imagens / "receita_por_mes.svg"); plt.close()
 
     SAIDAS.mkdir(exist_ok=True)
     for nome, serie in resumos.items():
