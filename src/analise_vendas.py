@@ -39,6 +39,8 @@ def main() -> None:
     imagens.mkdir(exist_ok=True)
     resumos["receita_por_categoria"].plot(kind="barh", color="#2f7d4f", title="Receita por categoria")
     plt.tight_layout(); plt.savefig(imagens / "receita_por_categoria.svg"); plt.close()
+    resumos["receita_por_regiao"].plot(kind="bar", color="#2f7d4f", title="Receita por região")
+    plt.tight_layout(); plt.savefig(imagens / "receita_por_regiao.svg"); plt.close()
     resumos["receita_por_mes"].plot(marker="o", color="#2f7d4f", title="Receita por mês")
     plt.tight_layout(); plt.savefig(imagens / "receita_por_mes.svg"); plt.close()
 

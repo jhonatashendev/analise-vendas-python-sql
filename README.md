@@ -31,6 +31,8 @@ Receita por categoria: Eletrônicos R$ 271.299,60 · Casa e Escritório R$ 130.5
 
 ![Receita por mês](imagens/receita_por_mes.svg)
 
+![Receita por região](imagens/receita_por_regiao.svg)
+
 ## Insights da base de exemplo
 
 - **Eletrônicos concentra a receita**: R$ 271.299,60 de R$ 482.932,00 (56%), puxado por Notebook e Monitor. Papelaria é residual (menos de 1%).
