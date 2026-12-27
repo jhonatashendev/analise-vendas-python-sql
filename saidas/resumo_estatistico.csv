@@ -1,0 +1,14 @@
+,valor
+pedidos,360.0
+media,1341.48
+mediana,599.5
+desvio_padrao,2202.51
+coef_variacao_pct,164.19
+minimo,19.9
+q1,199.9
+q3,1499.8
+maximo,14499.5
+iqr,1299.9
+limite_superior_outlier,3449.65
+outliers_qtd,38.0
+outliers_pct,10.56

@@ -4,6 +4,23 @@ Projeto de análise de dados de vendas criado do zero para portfólio: uma base 
 
 > Base fictícia gerada para estudo: 360 pedidos de janeiro a junho de 2026, com produto, categoria, quantidade, preço, região, cidade e canal de venda.
 
+## A história por trás da análise
+
+> Cenário fictício, criado para dar contexto à base de exemplo.
+
+A **Horizonte Casa & Tech** é uma loja de médio porte que vende eletrônicos, itens de casa e escritório, esporte, beleza e papelaria, na loja física e no online. No começo de 2026, o dono precisou decidir onde colocar o dinheiro do segundo semestre: abrir uma segunda loja física ou investir de vez no online.
+
+A gerente da loja física jurava que o movimento da loja era o motor das vendas. O responsável pelo online achava o contrário, mas ninguém tinha número: a "análise" era a impressão de quem estava no caixa.
+
+A decisão foi olhar os 360 pedidos do semestre antes de gastar qualquer real. Foi aí que a história mudou:
+
+- O **online respondeu por 65% da receita** (R$ 314.494,00 contra R$ 168.438,00 da loja física), com praticamente o mesmo número de pedidos. A loja física era o motor do movimento, não o da receita.
+- O **ticket médio de R$ 1.341,48 escondia a realidade**: metade dos pedidos foi de até R$ 599,50. Quem puxa a média para cima são poucos pedidos grandes de eletrônicos, e 38 pedidos (10,6%) são outliers estatísticos.
+- A probabilidade de um pedido online ser de eletrônicos (29,3%) é praticamente igual à dos pedidos em geral (29,2%): **o canal não muda o que o cliente compra**, muda quanto ele gasta.
+- Na simulação do mês seguinte, a receita esperada ficou em torno de R$ 80 mil, mas com faixa provável bem larga, de R$ 54,6 mil a R$ 110,6 mil. Planejar só pela média seria planejar no escuro.
+
+Com isso, a decisão fictícia da Horizonte foi investir no online, acompanhar o ticket pela **mediana** (e não só pela média) e usar a faixa da simulação no planejamento, em vez de um número único.
+
 ## Perguntas que o projeto responde
 
 - Qual foi a receita total e o ticket médio do período?
@@ -39,27 +56,52 @@ Receita por categoria: Eletrônicos R$ 271.299,60 · Casa e Escritório R$ 130.5
 - **Online vende quase o dobro da loja física**: R$ 314.494,00 x R$ 168.438,00 (65% da receita), mesmo com os mesmos produtos nos dois canais.
 - **Junho foi o melhor mês** (R$ 117.601,50), bem acima da média mensal de cerca de R$ 80 mil, vale investigar o que puxou esse pico antes de tratá-lo como tendência.
 
+## Estatística e probabilidade
+
+Rodando `python src/estatisticas.py`, a base ganha uma camada estatística sobre o ticket por pedido:
+
+| Medida | Valor |
+|---|---|
+| Média | R$ 1.341,48 |
+| Mediana | R$ 599,50 |
+| Desvio padrão | R$ 2.202,51 |
+| Coeficiente de variação | 164% |
+| Intervalo de confiança de 95% da média | R$ 1.113,19 a R$ 1.569,76 |
+| Outliers (regra do IQR, acima de R$ 3.449,65) | 38 pedidos (10,6%) |
+
+![Distribuição do ticket por pedido](imagens/histograma_ticket.svg)
+
+O que a estatística revela que os KPIs sozinhos não mostram:
+
+- **A média engana**: a mediana (R$ 599,50) é menos da metade da média (R$ 1.341,48). A distribuição é puxada por poucos pedidos grandes, e o desvio padrão maior que a média (CV de 164%) confirma a dispersão.
+- **Probabilidades da base**: 29,2% dos pedidos são de Eletrônicos, 50,3% são online e 32,2% têm ticket acima de R$ 1.000.
+- **Canal e categoria são praticamente independentes**: P(Eletrônicos | online) = 29,3% ≈ P(Eletrônicos) = 29,2%. Saber o canal não muda a chance da categoria.
+- **Correlação quantidade x receita do pedido: 0,31 (fraca)**. Quem manda no ticket é o preço do produto, não a quantidade comprada.
+- **Monte Carlo (10.000 simulações)**: um mês com 60 pedidos tem receita esperada de R$ 80.556,32, faixa provável (P5 a P95) de R$ 54.642,17 a R$ 110.632,44 e 48,5% de chance de passar de R$ 80 mil.
+
 ## Como rodar a análise em Python
 
 ```bash
 pip install -r requirements.txt
 python src/analise_vendas.py
+python src/estatisticas.py
 ```
 
-O script lê `dados/vendas.csv`, calcula os KPIs e grava os resumos em `saidas/` (receita por categoria, por região, por mês e ranking de produtos, em CSV).
+O primeiro script lê `dados/vendas.csv`, calcula os KPIs e grava os resumos em `saidas/` (receita por categoria, por região, por mês e ranking de produtos, em CSV). O segundo faz a parte estatística e grava `saidas/resumo_estatistico.csv` e `saidas/probabilidades_categoria.csv`.
 
 ## Estrutura
 
 ```
 dados/            Base de vendas de exemplo (CSV)
-src/              Script de análise em Python com pandas
+src/              Scripts de análise em Python (KPIs e estatística)
 sql/              Consultas SQL dos mesmos indicadores
 powerbi/          Medidas DAX equivalentes para o painel no Power BI
 ```
 
 ## Tecnologias
 
-- Python (pandas, matplotlib)
+- Python (pandas, matplotlib, scipy)
+- Estatística descritiva, probabilidade e simulação de Monte Carlo
 - SQL (MySQL / SQL Server)
 - Power BI e DAX (medidas em `powerbi/medidas_dax.md`)
 - Git e GitHub
