@@ -19,7 +19,7 @@ A decisão foi olhar os 360 pedidos do semestre antes de gastar qualquer real. F
 - A probabilidade de um pedido online ser de eletrônicos (29,3%) é praticamente igual à dos pedidos em geral (29,2%): **o canal não muda o que o cliente compra**, muda quanto ele gasta.
 - Na simulação do mês seguinte, a receita esperada ficou em torno de R$ 80 mil, mas com faixa provável bem larga, de R$ 54,6 mil a R$ 110,6 mil. Planejar só pela média seria planejar no escuro.
 
-Com isso, a decisão fictícia da Horizonte foi investir no online, acompanhar o ticket pela **mediana** (e não só pela média) e usar a faixa da simulação no planejamento, em vez de um número único.
+Com isso, a decisão fictícia da Horizonte foi investir no online, acompanhar o ticket pela **mediana** (e não só pela média) e usar a faixa da simulação no planejamento, em vez de um número único. Depois, o teste de hipótese da seção de análises avançadas confirmou a intuição com prova estatística: o ticket online é maior de verdade (p = 0,0006).
 
 ## Perguntas que o projeto responde
 
@@ -79,15 +79,35 @@ O que a estatística revela que os KPIs sozinhos não mostram:
 - **Correlação quantidade x receita do pedido: 0,31 (fraca)**. Quem manda no ticket é o preço do produto, não a quantidade comprada.
 - **Monte Carlo (10.000 simulações)**: um mês com 60 pedidos tem receita esperada de R$ 80.556,32, faixa provável (P5 a P95) de R$ 54.642,17 a R$ 110.632,44 e 48,5% de chance de passar de R$ 80 mil.
 
+## Análises avançadas
+
+Rodando `python src/analises_avancadas.py`, três análises completam o projeto:
+
+**1. Teste de hipótese: o ticket online é maior de verdade?**
+Teste t de Welch comparando o ticket dos dois canais. Online: média de R$ 1.737,54 (181 pedidos). Loja física: média de R$ 940,99 (179 pedidos). Resultado: **t = 3,50 e p = 0,0006**, diferença significativa a 5%. Não é acaso da amostra: o ticket online é maior de verdade.
+
+![Ticket médio por canal](imagens/ticket_por_canal.svg)
+
+**2. Curva ABC (Pareto) dos produtos**
+De 14 produtos, só **5 são classe A e respondem por 83,1% da receita**: Notebook, Monitor 24pol, Cadeira de escritório, Mesa de escritório e Tênis de corrida. A classe B tem 5 produtos (13,6%) e a C tem 4 (3,3%). A classificação completa está em `saidas/classificacao_abc.csv`.
+
+![Curva ABC dos produtos](imagens/curva_abc.svg)
+
+**3. Previsão de receita para 2026-07**
+Regressão linear sobre a receita mensal de janeiro a junho: tendência de alta de **R$ 8.059,14 por mês** (R² = 0,49). Previsão para julho: **R$ 108.695,65**, com intervalo de previsão de 95% bem largo, de R$ 43.570,38 a R$ 173.820,91. Com só 6 meses de base e um pico em junho, a faixa larga é honesta: a previsão aponta a direção, não um número exato.
+
+![Previsão de receita](imagens/previsao_receita.svg)
+
 ## Como rodar a análise em Python
 
 ```bash
 pip install -r requirements.txt
 python src/analise_vendas.py
 python src/estatisticas.py
+python src/analises_avancadas.py
 ```
 
-O primeiro script lê `dados/vendas.csv`, calcula os KPIs e grava os resumos em `saidas/` (receita por categoria, por região, por mês e ranking de produtos, em CSV). O segundo faz a parte estatística e grava `saidas/resumo_estatistico.csv` e `saidas/probabilidades_categoria.csv`.
+O primeiro script lê `dados/vendas.csv`, calcula os KPIs e grava os resumos em `saidas/` (receita por categoria, por região, por mês e ranking de produtos, em CSV). O segundo faz a parte estatística e grava `saidas/resumo_estatistico.csv` e `saidas/probabilidades_categoria.csv`. O terceiro roda o teste de hipótese, a curva ABC e a previsão, e grava `saidas/classificacao_abc.csv`.
 
 ## Estrutura
 
