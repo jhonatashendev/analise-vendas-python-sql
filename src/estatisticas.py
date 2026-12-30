@@ -102,7 +102,9 @@ def main() -> None:
     IMAGENS.mkdir(exist_ok=True)
     ticket.plot(kind="hist", bins=20, color="#2f7d4f", title="Distribuição do ticket por pedido (R$)")
     plt.tight_layout()
+    (IMAGENS / "prints").mkdir(exist_ok=True)
     plt.savefig(IMAGENS / "histograma_ticket.svg")
+    plt.savefig(IMAGENS / "prints" / "histograma_ticket.png", dpi=200)
     plt.close()
 
     # --- Saídas em CSV ---

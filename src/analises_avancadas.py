@@ -57,6 +57,7 @@ def teste_hipotese(df: pd.DataFrame) -> dict:
     plt.ylabel("Ticket médio (R$)")
     plt.tight_layout()
     plt.savefig(IMAGENS / "ticket_por_canal.svg")
+    plt.savefig(IMAGENS / "prints" / "ticket_por_canal.png", dpi=200)
     plt.close()
 
     return {
@@ -99,6 +100,7 @@ def curva_abc(df: pd.DataFrame) -> pd.DataFrame:
     plt.title("Curva ABC (Pareto) dos produtos")
     fig.tight_layout()
     fig.savefig(IMAGENS / "curva_abc.svg")
+    fig.savefig(IMAGENS / "prints" / "curva_abc.png", dpi=200)
     plt.close(fig)
 
     abc.round(2).to_csv(SAIDAS / "classificacao_abc.csv", index=False)
@@ -136,6 +138,7 @@ def previsao(df: pd.DataFrame) -> dict:
     plt.legend()
     plt.tight_layout()
     plt.savefig(IMAGENS / "previsao_receita.svg")
+    plt.savefig(IMAGENS / "prints" / "previsao_receita.png", dpi=200)
     plt.close()
 
     return {"tendencia_mes": reg.slope, "r2": reg.rvalue ** 2,
@@ -149,6 +152,7 @@ def main() -> None:
 
     SAIDAS.mkdir(exist_ok=True)
     IMAGENS.mkdir(exist_ok=True)
+    (IMAGENS / "prints").mkdir(exist_ok=True)
     teste_hipotese(df)
     curva_abc(df)
     previsao(df)

@@ -98,6 +98,28 @@ Regressão linear sobre a receita mensal de janeiro a junho: tendência de alta 
 
 ![Previsão de receita](imagens/previsao_receita.svg)
 
+## Segmentação de pedidos e independência (machine learning)
+
+Rodando `python src/segmentacao.py`, a parte mais avançada do projeto:
+
+**1. Qui-quadrado: canal e categoria são independentes?**
+O teste qui-quadrado sobre a tabela canal x categoria deu **χ² = 3,75 e p = 0,4409**: sem associação. É a confirmação formal do que as probabilidades condicionais já sugeriam: o canal não muda o mix de categorias que o cliente compra.
+
+![Pedidos por canal e categoria](imagens/mapa_canal_categoria.svg)
+
+**2. Segmentação dos pedidos com K-Means (scikit-learn)**
+O algoritmo agrupou os 360 pedidos em 3 perfis, por ticket e quantidade:
+
+| Segmento | Pedidos | % dos pedidos | Ticket médio | % da receita |
+|---|---|---|---|---|
+| Econômico | 129 | 35,8% | R$ 250,70 | 6,7% |
+| Intermediário | 121 | 33,6% | R$ 523,81 | 13,1% |
+| Premium | 110 | 30,6% | R$ 3.520,09 | 80,2% |
+
+O segmento premium é só 30,6% dos pedidos, mas responde por **80,2% da receita**, o mesmo padrão da curva ABC, agora descoberto pelo algoritmo em vez de uma regra manual. Detalhes em `saidas/perfis_segmentos.csv`.
+
+![Segmentos de pedidos](imagens/segmentos_pedidos.svg)
+
 ## Como rodar a análise em Python
 
 ```bash
@@ -105,9 +127,10 @@ pip install -r requirements.txt
 python src/analise_vendas.py
 python src/estatisticas.py
 python src/analises_avancadas.py
+python src/segmentacao.py
 ```
 
-O primeiro script lê `dados/vendas.csv`, calcula os KPIs e grava os resumos em `saidas/` (receita por categoria, por região, por mês e ranking de produtos, em CSV). O segundo faz a parte estatística e grava `saidas/resumo_estatistico.csv` e `saidas/probabilidades_categoria.csv`. O terceiro roda o teste de hipótese, a curva ABC e a previsão, e grava `saidas/classificacao_abc.csv`.
+O primeiro script lê `dados/vendas.csv`, calcula os KPIs e grava os resumos em `saidas/` (receita por categoria, por região, por mês e ranking de produtos, em CSV). O segundo faz a parte estatística e grava `saidas/resumo_estatistico.csv` e `saidas/probabilidades_categoria.csv`. O terceiro roda o teste de hipótese, a curva ABC e a previsão, e grava `saidas/classificacao_abc.csv`. O quarto faz o qui-quadrado e a segmentação, e grava `saidas/perfis_segmentos.csv`. Todos os scripts também salvam os gráficos em PNG de alta resolução em `imagens/prints/`, prontos para apresentações e publicações.
 
 ## Estrutura
 
@@ -120,8 +143,10 @@ powerbi/          Medidas DAX equivalentes para o painel no Power BI
 
 ## Tecnologias
 
-- Python (pandas, matplotlib, scipy)
+- Python (pandas, matplotlib, scipy, scikit-learn)
 - Estatística descritiva, probabilidade e simulação de Monte Carlo
+- Machine learning: segmentação de pedidos com K-Means
+- Guia de ferramentas do projeto: [docs/ferramentas.md](docs/ferramentas.md) (o que cada uma faz e como foi usada)
 - SQL (MySQL / SQL Server)
 - Power BI e DAX (medidas em `powerbi/medidas_dax.md`)
 - Git e GitHub

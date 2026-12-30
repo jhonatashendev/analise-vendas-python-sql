@@ -37,12 +37,14 @@ def main() -> None:
 
     imagens = BASE / "imagens"
     imagens.mkdir(exist_ok=True)
+    prints = imagens / "prints"
+    prints.mkdir(exist_ok=True)
     resumos["receita_por_categoria"].plot(kind="barh", color="#2f7d4f", title="Receita por categoria")
-    plt.tight_layout(); plt.savefig(imagens / "receita_por_categoria.svg"); plt.close()
+    plt.tight_layout(); plt.savefig(imagens / "receita_por_categoria.svg"); plt.savefig(prints / "receita_por_categoria.png", dpi=200); plt.close()
     resumos["receita_por_regiao"].plot(kind="bar", color="#2f7d4f", title="Receita por região")
-    plt.tight_layout(); plt.savefig(imagens / "receita_por_regiao.svg"); plt.close()
+    plt.tight_layout(); plt.savefig(imagens / "receita_por_regiao.svg"); plt.savefig(prints / "receita_por_regiao.png", dpi=200); plt.close()
     resumos["receita_por_mes"].plot(marker="o", color="#2f7d4f", title="Receita por mês")
-    plt.tight_layout(); plt.savefig(imagens / "receita_por_mes.svg"); plt.close()
+    plt.tight_layout(); plt.savefig(imagens / "receita_por_mes.svg"); plt.savefig(prints / "receita_por_mes.png", dpi=200); plt.close()
 
     SAIDAS.mkdir(exist_ok=True)
     for nome, serie in resumos.items():
